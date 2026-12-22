@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=OMEN Keyboard Lighting
+Comment=Set the colours, brightness and effects of the OMEN RGB keyboard
+Exec=omen-rgb-gui
+Icon=input-keyboard
+Terminal=false
+Categories=Settings;HardwareSettings;GTK;
+Keywords=rgb;keyboard;backlight;omen;lighting;
+StartupWMClass=io.github.vu3raz.OmenRgbGui

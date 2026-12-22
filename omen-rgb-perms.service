@@ -1,0 +1,13 @@
+[Unit]
+Description=Let the input group control the OMEN RGB keyboard
+After=systemd-modules-load.service systemd-udevd.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/omen-rgb-perms
+RemainAfterExit=yes
+# the script can wait up to ~140 s for the driver; the default 90 s would kill it
+TimeoutStartSec=180
+
+[Install]
+WantedBy=multi-user.target
